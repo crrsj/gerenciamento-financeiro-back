@@ -30,7 +30,8 @@ src/main/java/br/com/despesas
 ├── service      # Regras de negócio
 └── relatorio    # Serviços de relatórios em Pdf
 
-![despesas](https://github.com/user-attachments/assets/785e4567-b5dc-4f02-8f77-8a6d74b49f92)
+<img width="1920" height="1080" alt="t6" src="https://github.com/user-attachments/assets/48de123d-3c56-46e9-b81e-e7addf7e3301" />
+<img width="1920" height="1080" alt="t7" src="https://github.com/user-attachments/assets/a38d0ddf-824d-4a00-83df-25c741246dca" />
 
 
 👨‍💻 Autor
