@@ -1,5 +1,4 @@
-<img width="1920" height="1080" alt="t2" src="https://github.com/user-attachments/assets/76e4ad1f-f719-458f-ae81-afeb1057f774" />
-<img width="1920" height="1080" alt="t2" src="https://github.com/user-attachments/assets/37c59e74-7e6b-4e84-86c2-f4b6b8ef812c" />
+
 📊 Sistema de Controle de Despesas Domésticas
 
 Este projeto é um sistema financeiro para controle de despesas domésticas, desenvolvido com Java + Spring Boot no backend.
