@@ -17,9 +17,8 @@ public class Despesa {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String descricao;
-    private BigDecimal valorTotal;
-    @JsonFormat(shape = JsonFormat.Shape.STRING,pattern = "dd/MM/yyyy")
     private LocalDate data;
+    private BigDecimal valorTotal;
     @Enumerated(EnumType.STRING)
     private FormaPagamento formaPagamento;
     private int parcelas;

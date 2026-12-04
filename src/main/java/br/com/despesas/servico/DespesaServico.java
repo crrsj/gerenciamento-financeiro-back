@@ -66,7 +66,7 @@ public class DespesaServico {
 
     public DespesaDto atualizarDespesa(Long id, DespesaDto dto) {
         Despesa despesa = despesaRepositorio.findById(id)
-                .orElseThrow(() -> new RuntimeException("Despesa não encontrada"));
+                .orElseThrow(() -> new DespesaNaoEncontrada("Despesa não encontrada"));
 
         Categoria categoria = categoriaRepositorio.findByNome(dto.categoria())
                 .orElseThrow(() -> new CategoriaNaoEncontrada("Categoria não encontrada"));

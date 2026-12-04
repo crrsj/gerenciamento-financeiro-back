@@ -6,6 +6,7 @@ import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.media.Content;
 import io.swagger.v3.oas.annotations.media.Schema;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -20,7 +21,6 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/despesas")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "*")
 public class DespesaControle {
 
     private final DespesaServico despesaServico;
@@ -30,7 +30,7 @@ public class DespesaControle {
     @ApiResponse(responseCode = "201", description = " sucesso", content = {
             @Content(mediaType = "application.json", schema = @Schema(implementation = ResponseEntity.class))
     })
-    public ResponseEntity<DespesaDto> salvarDespesa(@RequestBody DespesaDto despesaDto) {
+    public ResponseEntity<DespesaDto> salvarDespesa(@RequestBody @Valid DespesaDto despesaDto) {
         return ResponseEntity.status(HttpStatus.CREATED).body(despesaServico.salvarDespesa(despesaDto));
     }
 
@@ -63,7 +63,7 @@ public class DespesaControle {
     @ApiResponse(responseCode = "200", description = " sucesso", content = {
             @Content(mediaType = "application.json", schema = @Schema(implementation = ResponseEntity.class))
     })
-    public ResponseEntity<DespesaDto> atualizarDSespesas(@PathVariable Long id, @RequestBody DespesaDto despesaDto) {
+    public ResponseEntity<DespesaDto> atualizarDespesas(@PathVariable Long id, @RequestBody @Valid DespesaDto despesaDto) {
         return ResponseEntity.status(HttpStatus.OK).body(despesaServico.atualizarDespesa(id, despesaDto));
     }
 
