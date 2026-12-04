@@ -1,7 +1,7 @@
 📊 Sistema de Controle de Despesas Domésticas
 
 Este projeto é um sistema financeiro para controle de despesas domésticas, desenvolvido com Java + Spring Boot no backend.
-O sistema permite cadastrar, listar, atualizar, excluir e gerar relatórios em PDF de despesas mensais.
+O sistema permite cadastrar, listar, atualizar, excluir e gerar relatórios em PDF de despesas mensais, além de possuir as funções de cadastrar login e senha.
 
 🚀 Tecnologias Utilizadas
 
